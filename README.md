@@ -315,7 +315,8 @@ at the tracker there is nothing to re-point, ever.
 | on the list, has reflected | their name, and **My assessments · *r* of *n* reflected →** — *n* counts the tests they could reflect on (finished, unfinished, or held because they never finished or opened the reflection), once each, never an earlier year's score done without the reflection system (11 Nov 2026); *r* the reflections they finished |
 | has an unfinished reflection | **… · *k* unfinished** — counted apart, never added in. The card still links through, because the page says what is missing and why |
 | practice in a lab or Bio English, but no reflection yet | **My assessments · your practice →** — My assessments shows their practice too |
-| on the list, nothing recorded yet | their name, and *Your assessments start at your first reflection* — no link to an empty page |
+| on the class list (the labs script's Students tab), nothing recorded yet: a pupil who joined late, a Year 9 before the first test | **My assessments · no assessments yet →** — the page has every topic and their homework from day one (2 Dec 2026, reflection §40.297) |
+| on no class list, nothing recorded | their name, and *Not on the class list yet · ask your teacher to add you* — My assessments says the same |
 | a teacher in test mode who has only used the TEST class | **My test assessments · …**, or *Test mode · no test reflections yet* |
 | a teacher in teacher mode | **Assessment system →**, the teacher page (below) |
 | signed in with a personal account | *Use your …nlcsjeju.kr account*, with the sign-in button again |
